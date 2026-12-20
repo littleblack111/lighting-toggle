@@ -1,0 +1,10 @@
+[package]
+name = "lighting-toggle"
+version = "0.1.0"
+edition = "2024"
+description = "Standalone all-off / all-on-white lighting toggle for HP OMEN and Bloody A70"
+
+[dependencies]
+bloody-a70 = { path = "../bloody-a70" }
+hp-omen-gpu-rgb = { path = "../hp-omen-gpu-rgb" }
+omen-rgb = { path = "../omen-rgb" }
